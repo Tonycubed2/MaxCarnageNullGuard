@@ -1,0 +1,4 @@
+Fixed: the game no longer stops at startup with "failed to open address library file" (Skyrim 1.7.x, or the Address Library missing for your game version).
+When the Address Library loads, everything runs exactly as before. Without it, the null-crash guard and the limb twitch fix still run; only the limb physics re-commit is off.
+Includes the limb twitch fix: gored corpses no longer twitch forever (Maximum Carnage wiped the cut limb's ragdoll collision group).
+To update: replace MaxCarnageNullGuard.dll.
